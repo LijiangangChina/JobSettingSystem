@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobSettingSystem", "JobSettingSystem.csproj", "{054ABE9D-5E00-4E1E-A5B0-FA31884DA73D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{054ABE9D-5E00-4E1E-A5B0-FA31884DA73D}.Debug|x86.ActiveCfg = Debug|x86
+		{054ABE9D-5E00-4E1E-A5B0-FA31884DA73D}.Debug|x86.Build.0 = Debug|x86
+		{054ABE9D-5E00-4E1E-A5B0-FA31884DA73D}.Release|x86.ActiveCfg = Release|x86
+		{054ABE9D-5E00-4E1E-A5B0-FA31884DA73D}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3CFD21ED-9108-4FDB-B17B-17AD982301E7}
+	EndGlobalSection
+EndGlobal
