@@ -1,6 +1,5 @@
 ﻿using DevExpress.XtraGrid.Views.Grid;
 using DevExpress.XtraSplashScreen;
-using DevExpress.XtraWaitForm;
 using JobSettingSystem.Models.Settings.SvnToLenovo;
 using JobSettingSystem.Utils;
 using JobSettingSystem.Utils.CrmApi;

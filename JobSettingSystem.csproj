@@ -10,7 +10,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>JobSettingSystem</RootNamespace>
     <AssemblyName>JobSettingSystem</AssemblyName>
-    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
     <TargetFrameworkProfile>
     </TargetFrameworkProfile>
     <FileAlignment>512</FileAlignment>
@@ -143,17 +143,17 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="ChildForm\ChildFormSettingsSvnToLenovo.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="ChildForm\ChildFormSettingsSvnToLenovo.Designer.cs">
-      <DependentUpon>ChildFormSettingsSvnToLenovo.cs</DependentUpon>
-    </Compile>
     <Compile Include="ChildForm\ChildFormHome.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="ChildForm\ChildFormHome.Designer.cs">
       <DependentUpon>ChildFormHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChildForm\ChildFormSettingsSvnToLenovo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForm\ChildFormSettingsSvnToLenovo.Designer.cs">
+      <DependentUpon>ChildFormSettingsSvnToLenovo.cs</DependentUpon>
     </Compile>
     <Compile Include="FormMain.cs">
       <SubType>Form</SubType>
@@ -183,11 +183,11 @@
     <Compile Include="Utils\MessageUtils.cs" />
     <Compile Include="Utils\SqlHelper.cs" />
     <Compile Include="Utils\CommonUtils.cs" />
-    <EmbeddedResource Include="ChildForm\ChildFormSettingsSvnToLenovo.resx">
-      <DependentUpon>ChildFormSettingsSvnToLenovo.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="ChildForm\ChildFormHome.resx">
       <DependentUpon>ChildFormHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChildForm\ChildFormSettingsSvnToLenovo.resx">
+      <DependentUpon>ChildFormSettingsSvnToLenovo.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormMain.resx">
       <DependentUpon>FormMain.cs</DependentUpon>
